@@ -1,0 +1,1 @@
+TODO: This page will describe how to install a closed box around the printer

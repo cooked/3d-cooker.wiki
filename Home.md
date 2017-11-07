@@ -1,1 +1,9 @@
 Welcome to the 3d-cooker wiki!
+
+## Features
+
+## Instructions
+In the following pages, you will find the information necessary to build and operate the 3d-cooker delta robot.  
+1. [Mechanical and electrical assembly](https://github.com/cooked/3d-cooker/wiki/Assembly)
+2. [Firmware configuration](https://github.com/cooked/3d-cooker/wiki/Firmware)
+3. [Printer calibration and fine tuning](https://github.com/cooked/3d-cooker/wiki/Calibration)
