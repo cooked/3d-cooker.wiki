@@ -4,7 +4,7 @@ Welcome to the 3d-cooker wiki!
 
 ## Bill of Materials
 1. [3D Cooker mod. B]()
-2. [3D Cooker mod. T]()
+2. [3D Cooker mod. T](https://github.com/cooked/3d-cooker/wiki/BOM---3D-Cooker-mod.-T)
 
 ## Building Instructions
 In the following pages, you will find the information necessary to build and operate the 3d-cooker delta robot.  
