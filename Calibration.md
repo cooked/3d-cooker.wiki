@@ -1,13 +1,37 @@
-This section describes the procedures to calibrate and fine tune all the active parts of the printer. Before moving on make sure to have completed the configuration steps of the control board described in the [Electronics](https://github.com/cooked/3d-cooker/wiki/Electronics) section.
+This section describes the procedures to calibrate and fine tune all the active parts of the printer. Before moving on, make sure to have completed the configuration steps of the control board described in the [Electronics](https://github.com/cooked/3d-cooker/wiki/Electronics) section.
+Complete the tuning steps in the order below 
 
 ## Extruder calibration
+This calibration can also be executed at the end
 list of common drive-gears: http://reprap.org/wiki/Drive-gear
 
 ## Autocalibration of the printer geometry
+From Pronterface, or similar software, launch the autocalibration procedure with the G33 code.
+The iterative process will try to identify the real position of the towers (angle errors), of the end-switches (heigh errors), and the total printer height. 
+Once the calibration is completed, follow the instruction in the command line and store the parameters in memory, or update them in the firmware and flash it again.
+
+Verify the home position moving the nozzle 5mm above the bed
+G1 X0 Y0 Z5 F6000  
+then lower it gradually to Z0 in 1mm or .1mm manual steps.
+
+Use a piece of paper to gauge the distance between the nozzle and the bed. If the nozzle is too high or too low on the bed, follow the steps in the next section to correct it.
 
 ## Calibration of the bed probe position
-probe above/below nozzle definition: https://github.com/MarlinFirmware/Marlin/issues/6734  
-EEPROM commands: https://github.com/MarlinFirmware/Marlin/wiki/EEPROM 
+The bed probe offset can be changed in the firmware to fine tune the zero of the nozzle (Z0 position, above the bed, in particular).  
+In general, the value of the bed probe offset depends on the particular hardware used as a probe. The 3D cooker uses a microswitch that is activated pushing the nozzle tip down onto the bed surface.  
+The Z probe offset ideally corresponds to the stroke of the microswitch and it's a positive number (typically few 1/10mm). Because of this, the bed probe is in fact installed "above" the nozzle (see [probe above/below nozzle definition](https://github.com/MarlinFirmware/Marlin/issues/6734))
+
+
+1. check the current Z_PROBE_OFFSET: `M851` (e.g. 0.75)
+2. move the nozzle to zero: `G1 X0 Y0 Z0 F6000` 
+3. check the clearance between the tip and the bed with a piece of paper
+* reduce the Z_PROBE_OFFSET with: `M851 Z0.xx` (e.g. 0.65) if the nozzle is far above the bed
+* reduce the Z_PROBE_OFFSET with: `M851 Z0.xx` (e.g. 0.85) if the nozzle crushes down into the bed
+4. move the nozzle to home: 
+`G28`
+5. repeat from point 2 till the clearance is right and the paper is scraping just a bit when sliding between the nozzle and the bed. 
+6. store the value in the EEPROM: 
+`M500` (and read to confirm `M501`)
 
 ## Auto bed leveling
 
