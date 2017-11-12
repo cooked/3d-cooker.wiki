@@ -2,8 +2,8 @@ This section describes the procedures to calibrate and fine tune all the active 
 Complete the tuning steps in the order below 
 
 ## Extruder calibration
-This calibration can also be executed at the end
-list of common drive-gears: http://reprap.org/wiki/Drive-gear
+TODO  
+common drive-gears: http://reprap.org/wiki/Drive-gear
 
 ## Autocalibration of the printer geometry
 From Pronterface, or similar software, launch the autocalibration procedure with the G33 code.
