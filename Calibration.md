@@ -34,7 +34,16 @@ The Z probe offset ideally corresponds to the stroke of the microswitch and it's
 `M500` (and read to confirm `M501`)
 
 ## Auto bed leveling
+The section before serves to fine tune the position of the nozzle at the bed center point.  
+Chances are that the bed is uneven and to compensate for bed deformations the be 
+1. Do auto bed leveling with G29
+2. store with M500
 
+in the slicer add the following to the pre-process code, after the G28 homing command:
+M420 S1  
+
+NOTE: repeat the autoleveling if you change the Z_PROBE_OFFSET
+ 
 ## Nozzle heater PID tuning
 
 ## Bed heater PID tuning
