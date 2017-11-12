@@ -26,7 +26,7 @@ The Z probe offset ideally corresponds to the stroke of the microswitch and it's
 2. move the nozzle to zero: `G1 X0 Y0 Z0 F6000` 
 3. check the clearance between the tip and the bed with a piece of paper
 * reduce the Z_PROBE_OFFSET with: `M851 Z0.xx` (e.g. 0.65) if the nozzle is far above the bed
-* reduce the Z_PROBE_OFFSET with: `M851 Z0.xx` (e.g. 0.85) if the nozzle crushes down into the bed
+* increase the Z_PROBE_OFFSET with: `M851 Z0.xx` (e.g. 0.85) if the nozzle crushes down into the bed
 4. move the nozzle to home: 
 `G28`
 5. repeat from point 2 till the clearance is right and the paper is scraping just a bit when sliding between the nozzle and the bed. 
