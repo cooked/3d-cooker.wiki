@@ -1,7 +1,7 @@
 Welcome to the 3d-cooker wiki!
 
 ## Bill of Materials
-1. [3D Cooker mod. B](https://github.com/cooked/3d-cooker/wiki/BOM-3D-Cooker-mod.-B)
+1. [3D Cooker mod. B](https://github.com/cooked/3d-cooker/wiki/BOM---3D-Cooker-mod.-B)
 2. [3D Cooker mod. T](https://github.com/cooked/3d-cooker/wiki/BOM---3D-Cooker-mod.-T)
 3. 3D Cooker mod. X
 
