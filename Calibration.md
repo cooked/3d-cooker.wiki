@@ -43,7 +43,7 @@ The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers
 1. run auto bed leveling with G29
 2. store with M500
 
-Add the following line to the slicer pre-process code, after the G28 homing command:
+Add the following line to the slicer pre-process code, after the G28 homing command:  
 M420 S1  
 
 NOTE: repeat the auto leveling every time you change the Z_PROBE_OFFSET
