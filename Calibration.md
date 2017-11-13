@@ -34,15 +34,19 @@ The Z probe offset ideally corresponds to the stroke of the microswitch and it's
 `M500` (and read to confirm `M501`)
 
 ## Auto bed leveling
-The section before serves to fine tune the position of the nozzle at the bed center point.  
-Chances are that the bed is uneven and to compensate for bed deformations the be 
-1. Do auto bed leveling with G29
+The automatic bed leveling is the procedure used to compensate for uneven build surface. It works probing several points on the bed and calculating the Z delta with respect to the Z0 calibrated in the previous section.
+
+This functionality must be enabled in firmware, configuring one of the available [automatic bed leveling algorithms](http://marlinfw.org/docs/features/auto_bed_leveling.html)  
+
+The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers.
+ 
+1. run auto bed leveling with G29
 2. store with M500
 
-in the slicer add the following to the pre-process code, after the G28 homing command:
+Add the following line to the slicer pre-process code, after the G28 homing command:
 M420 S1  
 
-NOTE: repeat the autoleveling if you change the Z_PROBE_OFFSET
+NOTE: repeat the auto leveling every time you change the Z_PROBE_OFFSET
  
 ## Nozzle heater PID tuning
 
