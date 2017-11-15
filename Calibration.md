@@ -38,9 +38,9 @@ The automatic bed leveling is the procedure used to compensate for uneven build 
 
 This functionality must be enabled in firmware, configuring one of the available [automatic bed leveling algorithms](http://marlinfw.org/docs/features/auto_bed_leveling.html)  
 
-The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers.
+The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers with tilted bed. In case of bumps on the build plate select AUTO_BED_LEVELING_BILINEAR
  
-1. run auto bed leveling with G29 V4 (Verbose output provides useful information during the process)
+1. run auto bed leveling with G29 V4 (verbose output provides useful information during the process)
 2. store with M500
 
 Add the following line to the slicer pre-process code, after the G28 homing command to enable the levelling matrix:  
