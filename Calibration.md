@@ -40,8 +40,9 @@ This functionality must be enabled in firmware, configuring one of the available
 
 The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers with tilted bed. In case of bumps on the build plate select AUTO_BED_LEVELING_BILINEAR
  
-1. run auto bed leveling with G29 V4 (verbose output provides useful information during the process)
-2. store with M500
+1. If you have a heated bed, heat it up to your average printing temperature
+2. run auto bed leveling with G29 V4 (verbose output provides useful information during the process)
+3. store with M500
 
 Add the following line to the slicer pre-process code, after the G28 homing command to enable the levelling matrix:  
 M420 S1  
