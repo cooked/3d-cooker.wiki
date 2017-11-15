@@ -40,13 +40,15 @@ This functionality must be enabled in firmware, configuring one of the available
 
 The AUTO_BED_LEVELING_LINEAR with 7x7 probing grid works best for delta printers.
  
-1. run auto bed leveling with G29
+1. run auto bed leveling with G29 V4 (Verbose output provides useful information during the process)
 2. store with M500
 
-Add the following line to the slicer pre-process code, after the G28 homing command:  
+Add the following line to the slicer pre-process code, after the G28 homing command to enable the levelling matrix:  
 M420 S1  
 
-NOTE: repeat the auto leveling every time you change the Z_PROBE_OFFSET
+NOTE 1: repeat the auto leveling every time you change the Z_PROBE_OFFSET
+NOTE 2: you can view the levelling matrix together with the enable/disabled flag with the command M420 V
+NOTE 3: The levelling matrix gets disabled after homing (no longer for Marling versions above 1.1.6)
  
 ## Nozzle heater PID tuning
 
