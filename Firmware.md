@@ -18,7 +18,7 @@ The printer runs on Marlin 1.1.4 firmware. The list of the 3D Cooker main config
 `#define DELTA_RADIUS 181.253`  
 `#define DELTA_HEIGHT 300.00`  
 
-### configure endstop  
+### Configure endstop  
   
 `#define USE_ZMIN_PLUG`  
 `#define USE_XMAX_PLUG`  
@@ -32,7 +32,7 @@ The printer runs on Marlin 1.1.4 firmware. The list of the 3D Cooker main config
 `#define Y_MAX_ENDSTOP_INVERTING false`  
 `#define Z_MAX_ENDSTOP_INVERTING false`  
   
-### configure motion and extrusion. 
+### Configure motion and extrusion. 
 Use the [Prusa calculator](http://www.prusaprinters.org/calculator/) with:  
 32 microsteps, 20 teeth, 1.8deg/step stepper motor
   
@@ -52,7 +52,7 @@ Below are default values for a delta printer. Refer to <<calibration setting>> t
 `#define DEFAULT_ZJERK                 18.0 // Must be same as XY for delta`  
 `#define DEFAULT_EJERK                  5.0`  
 
-### configure Z probe  
+### Configure Z probe  
   
 `#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN`  
 `// #define Z_MIN_PROBE_ENDSTOP`  
@@ -69,7 +69,7 @@ Below are default values for a delta printer. Refer to <<calibration setting>> t
   
 `#define Z_MIN_PROBE_REPEATABILITY_TEST`  
   
-### configure inversions  
+### Configure inversions  
   
 `#define INVERT_X_DIR true`  
 `#define INVERT_Y_DIR true`  
@@ -77,7 +77,7 @@ Below are default values for a delta printer. Refer to <<calibration setting>> t
   
 `#define INVERT_E0_DIR true`  
   
-### configure homing  
+### Configure homing  
   
 `#define Z_HOMING_HEIGHT 4  // (in mm) Minimal z height before homing (G28) for Z clearance above the bed`  
   
@@ -89,17 +89,26 @@ Set a relatively slow homing speed to prevent shocks when the carriages approach
 
 `#define HOMING_FEEDRATE_Z  2000`
 
-### disable software end-stop (necessary during calibration to move to negative values, below 0.0) 
+### Disable software end-stop (necessary during calibration to move to negative values, below 0.0) 
 `//#define MIN_SOFTWARE_ENDSTOPS`
   
 ### Enable unlimited extrusion length
 Comment out the following line  
 `// #define PREVENT_LENGTHY_EXTRUDE`  
 
-### configure auto leveling  
+### Configure auto leveling  
   
 `#define AUTO_BED_LEVELING_LINEAR`  
 `#define GRID_MAX_POINTS_X 3`  
   
-### LCD configuration
+### Configure LCD
 The 3DC has got no LCD.
+
+### Configure host keep alive
+Set the default interval of the keep-alive messages sent to the host to 10s 
+
+`#define DEFAULT_KEEPALIVE_INTERVAL 10` 
+
+If the host keep-alive functionality is enabled interval can be also adjusted at runtime with code M113  
+
+`M113 [S<seconds>]`
