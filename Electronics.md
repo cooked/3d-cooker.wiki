@@ -14,8 +14,15 @@ The MKS Base offers the hardware of the Arduino Mega and the RAMPS shield on a s
 
 ![wiring_mks_base][wiring_mks_base]
 
+### MKS Mini
+
+![wiring_mks_mini][wiring_mks_mini]
+
 [wiring_mks_base]: http://osoyoo.com/wp-content/uploads/2016/07/DBGD100200-10.jpg "wiring_mks_base"
 [wiring_mks_gen]: http://reprap.org/mediawiki/images/0/07/MKS_GEN-1.jpg "wiring_mks_gen"
+[wiring_mks_mini]: http://osoyoo.com/wp-content/uploads/2016/09/mks_mini_interface1.png "wiring_mks_mini"
+
+
 
 ## Stepper drivers
 see http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards
