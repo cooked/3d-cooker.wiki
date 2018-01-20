@@ -1,4 +1,4 @@
-This is a list of the most used commands to fine-tune and troubleshoot of your 3D printer. Refer to Marlin web page for the full list of the GCodes supported by the firmware.  
+This is a list of the most useful commands to fine-tune and troubleshoot of your 3D printer. Refer to Marlin web page for the full list of the GCodes supported by the firmware.  
 
 ## Autocalibration of delta printer, [G33](http://marlinfw.org/docs/gcode/G033.html)
 Send the command to probe the exact tower height, the end-stop offset, and the tower's angle.
