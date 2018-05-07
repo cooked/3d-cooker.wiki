@@ -1,11 +1,27 @@
+Step-by-step assembly instructions.  
+
 ## Frame
+
+### Motor mount
 TODO this page should contain the instruction to assemble the frame  
 
-## Motion system
-TODO this page should contain the instruction to assemble the carriages, the motors, and the timing belts  
+### Idler mount  
 
-## Hot end
+
+### Towers  
+
+
+### Carriage
+![](3d-cooker/resources/assembly_carriage.png)
+
+### Belt lock  
+
+
+### Arm  
+
+
+## Hot end  
 TODO this page should contain the instruction to assemble the effector block and the hot end  
 
-## Extruder
+## Extruder  
 TODO this page should contain the instruction to assemble the filament extruder  
