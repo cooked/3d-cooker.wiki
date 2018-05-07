@@ -12,7 +12,7 @@ TODO this page should contain the instruction to assemble the frame
 
 
 ### Carriage
-![](3d-cooker/resources/assembly_carriage.png)
+![](https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png)
 
 ### Belt lock  
 
