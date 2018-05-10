@@ -3,8 +3,6 @@ Step-by-step assembly instructions.
 ## Frame
 
 ### Motor mount
-The table lists the material for one motor mount. You need to assemble 3 of them.
-
 | Q.ty | Part |
 |-|-| 
 | 1 | [3D printed motor mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/frame_corner_motor.stl) | 
@@ -14,9 +12,14 @@ The table lists the material for one motor mount. You need to assemble 3 of them
 | 12 | M5x8 low-profile screw |
 | 12 | M5 hammer nut |
 
+NOTE - The materia is for a single motor mount. You need to build 3 of them.  
+
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly%20motor%20mount.png" width="500px">
+
 1. Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
 2. Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support)
 3. Place the M5 screws and nuts as shown in the video, but do not tight them, so that the alluminum extrusions can slide in place.
+  
 
 ### Motor base  
 | Q.ty | Part |
@@ -52,16 +55,17 @@ The frame is completed.
 ## Motion
 
 ### Carriage
-![](https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png)
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png" width="500px">
+
 
 ### Timing belt lock  
-
+TODO  
 
 ### Arm  
-
+TODO  
 
 ## Hot end  
-TODO this page should contain the instruction to assemble the effector block and the hot end  
+TODO  
 
 ## Extruder  
-TODO this page should contain the instruction to assemble the filament extruder  
+TODO 
