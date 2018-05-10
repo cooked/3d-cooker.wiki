@@ -63,10 +63,10 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 
 <img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_towers.png" width="500px">
 
-Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.
-Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.
+Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.  
+Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.  
 Tighten all the corner screws paying attention that the frame remains as straight as possible.  
-
+  
 The main body of the printer is now complete.   
 
 ## Motion
