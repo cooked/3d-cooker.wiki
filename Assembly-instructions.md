@@ -50,6 +50,8 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 3 | idler mount fully assembled | 
 | 6 | 20x40 330mm OpenVSlot extrusion |
 
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_base_idler.png" width="500px">
+
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.
 
 ### Towers  
@@ -57,12 +59,15 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 |-|-| 
 | 1 | motor base assembled | 
 | 1 | idler base assembled | 
-| 3 | 20x40 700mm OpenVSlot extrusion |
+| 3 | 20x40 750mm OpenVSlot extrusion |
 
-Place the idler base horizontally. Insert the 3 20x40 extrusion into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pocket, then tighten the base screws.  
-Place the motor base on the top of the towers and push it down evenly, so that the towers slide into the pocket completely, then tighten all the corner screws.  
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_towers.png" width="500px">
 
-The frame is now completed.   
+Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.
+Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.
+Tighten all the corner screws paying attention that the frame remains as straight as possible.  
+
+The main body of the printer is now complete.   
 
 ## Motion
 
