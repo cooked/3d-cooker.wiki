@@ -72,6 +72,14 @@ The main body of the printer is now complete.
 ## Motion
 
 ### Carriage
+| Q.ty | Part |
+|-|-| 
+| 1 | [3D printed carriage body](https://github.com/cooked/3d-cooker/blob/master/printed-parts/carriage_body.stl) | 
+| 3 | VSlot mini wheel |
+| 3 | M5x16 DIN 912 screw |
+| 3 | M4x10 DIN 912 screw |
+| 3 | 10mm M4 steel ball |
+
 <img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png" width="500px">
 
 
