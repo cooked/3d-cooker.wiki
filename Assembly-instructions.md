@@ -11,26 +11,38 @@ Step-by-step assembly instructions.
 | 4 | M3x10 DIN 912 screws |
 | 12 | M5x8 low-profile screw |
 | 12 | M5 hammer nut |
+| 1 | KW11-B switch |
 
 NOTE - The materia is for a single motor mount. You need to build 3 of them.  
 
 <img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly%20motor%20mount.png" width="500px">
 
-1. Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
-2. Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support)
-3. Place the M5 screws and nuts as shown in the video, but do not tight them, so that the alluminum extrusions can slide in place.
+Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
+Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support).  
+Place the M5 screws and nuts as shown in the video, but do not tight them, so that the alluminum extrusions can slide in place.  
   
-
 ### Motor base  
 | Q.ty | Part |
 |-|-| 
 | 3 | motor mount fully assembled | 
 | 6 | 20x20 330mm OpenVSlot extrusion |
 
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_base_motor.png" width="500px">
+
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.  
 
 ### Idler mount  
-[![](http://img.youtube.com/vi/FyHzaecqmy8/0.jpg)](http://www.youtube.com/watch?v=FyHzaecqmy8 "")
+| Q.ty | Part |
+|-|-| 
+| 1 | [3D printed idler mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/frame_corner_idler.stl) | 
+| 1 | GT2 idler pulley |
+| 1 | M5x25 DIN 912 screw |
+| 1 | M5 nut |
+| 12 | M5x8 low-profile screw |
+| 12 | M5 hammer nut |
+
+<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_idler_mount.png" width="500px">
+
 
 ### Idler base 
 | Q.ty | Part |
@@ -50,7 +62,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 Place the idler base horizontally. Insert the 3 20x40 extrusion into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pocket, then tighten the base screws.  
 Place the motor base on the top of the towers and push it down evenly, so that the towers slide into the pocket completely, then tighten all the corner screws.  
 
-The frame is completed.   
+The frame is now completed.   
 
 ## Motion
 
