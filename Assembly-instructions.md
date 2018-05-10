@@ -13,7 +13,7 @@ Step-by-step assembly instructions.
 | 12 | M5 hammer nut |
 | 1 | KW11-B switch |
 
-NOTE - The materia is for a single motor mount. You need to build 3 of them.  
+NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
 <img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly%20motor%20mount.png" width="500px">
 
