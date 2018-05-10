@@ -49,10 +49,12 @@ Place the motor base on the top of the towers and push it down evenly, so that t
 
 The frame is completed.   
 
+## Motion
+
 ### Carriage
 ![](https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png)
 
-### Belt lock  
+### Timing belt lock  
 
 
 ### Arm  
