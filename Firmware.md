@@ -8,7 +8,11 @@ The printer runs on Marlin 1.1.4 firmware. The list of the 3D Cooker main config
   
 `#define TEMP_SENSOR_0 5` 
 
-### Set printer geometry  
+### Set printer geometry
+This section contains some geometrical specifications of the printer. The single most important value is the resulting length of the diagonal arm, from center to center of the spherical joints. The value to fill in for DELTA_DIAGONAL_ROD parameter is:
+* 253 mm, for the model T with 245mm-long carbon tubes
+* 258 mm, for the model T with 250mm-long carbon tubes
+* 338 mm, for the model B with 330mm-long carbon tubes
   
 `#define DELTA_AUTO_CALIBRATION`  
 `#define DELTA_CALIBRATION_RADIUS 108.625`  
