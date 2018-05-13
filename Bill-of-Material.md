@@ -1,7 +1,23 @@
+Teh 3DCooker printer is composed of [3D printed parts](https://github.com/cooked/3d-cooker/tree/master/printed-parts) and off-the-shelf components. 
+Depending on the size of printer you're going to build pick the corresponding aluminum profiles from below. All the other parts are the same.  
+
+## Model T
+
+| |Name | Q.ty| Source | Notes |
+| --- | :--- | :---: | :--- | --- |
+|<img src="http://www.ratrig.com/media/catalog/product/cache/1/small_image/295x295/9df78eab33525d08d6e5fb8d27136e95/4/_/4_12_1.png" width="100" height="100">| VSlot 2040 1000mm  | 3     | [RatRig](http://www.ratrig.com/hardware2/vslot/v-slot-2040.html)| each cut to 250 + 250 + 500 mm|
+  
+## Model B
+
 | |Name | Q.ty| Source | Notes |
 | --- | :--- | :---: | :--- | --- |
 |<img src="http://www.ratrig.com/media/catalog/product/cache/1/small_image/295x295/9df78eab33525d08d6e5fb8d27136e95/4/_/4_12_1.png" width="100">| VSlot 2040 1000mm  | 3 | [RatRig](http://www.ratrig.com/hardware2/vslot/v-slot-2040.html)| each cut to 670 + 330 mm|
 |<img src="http://www.ratrig.com/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/8/_/8_4_1.png" width="100">| VSlot 2020 1000mm  | 2 | [RatRig](http://www.ratrig.com/hardware2/vslot/v-slot-2020.html)| each cut to 330 + 330 + 330 mm|
+
+## All  models
+
+| |Name | Q.ty| Source | Notes |
+| --- | :--- | :---: | :--- | --- |
 | <img src="https://ae01.alicdn.com/kf/HTB1EyzmLVXXXXXFXpXXq6xXFXXX8/10pcs-Openbuilds-V-Slot-Linear-Extrusion-Wheels-Delrin-plastic-Idler-Pulley-For-guide-rail-3D-Printer.jpg" width="100">| VSlot Mini Wheels  | 9     | [AliExpress](https://www.aliexpress.com/item/10pcs-Openbuilds-V-Slot-Linear-Extrusion-Wheels-Delrin-plastic-Idler-Pulley-For-guide-rail-3D-Printer/32623054810.html?spm=a2g0s.9042311.0.0.PRsbEH) | |
 | <img src="https://ae01.alicdn.com/kf/HTB1PBvUOVXXXXc_XFXXq6xXFXXXf/5pcs-lot-Free-Shipping-3D-printer-4-lead-Nema17-Stepper-Motor-42-motor-Nema-17-motor.jpg" width="100">| NEMA17 Stepper Motors  | 4     | [AliExpress](https://www.aliexpress.com/item/5pcs-lot-Free-Shipping-3D-printer-4-lead-Nema17-Stepper-Motor-42-motor-Nema-17-motor/32728425552.html?spm=a2g0s.9042311.0.0.ILHYQ7)| cables included |
 | <img src="https://ae01.alicdn.com/kf/HTB1cIE5PVXXXXb.XXXXq6xXFXXXM/POWGE-GT2-Timing-Pulley-20-teeth-Bore-5mm-6mm-6-35mm-8mm-for-Width-6mm-GT2.jpg" width="100">| GT2 Pulley 5mm bore  | 3     | [AliExpress](https://www.aliexpress.com/item/POWGE-GT2-Timing-Pulley-20-teeth-Bore-5mm-6mm-6-35mm-8mm-for-Width-6mm-GT2/32226562320.html?spm=a2g0s.9042311.0.0.GULa1d)| |
