@@ -13,7 +13,7 @@
 
 NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly%20motor%20mount.png" width="500px">
+<img src="https://github.com/cooked/3d-cooker/wiki/img/corner_motor.png" width="500px">
 
 Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
 Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support).  
@@ -39,7 +39,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 12 | M5x8 low-profile screw |
 | 12 | M5 hammer nut |
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_idler_mount.png" width="500px">
+<img src="https://github.com/cooked/3d-cooker/wiki/img/corner_idler.png" width="500px">
 
 
 ### Idler base 
@@ -59,7 +59,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 1 | idler base assembled | 
 | 3 | 20x40 750mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_towers.png" width="500px">
+<img src="https://github.com/cooked/3d-cooker/wiki/img/frame.png" width="500px">
 
 Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.  
 Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.  
@@ -78,7 +78,12 @@ The main body of the printer is now complete.
 | 3 | M4x10 DIN 912 screw |
 | 3 | 10mm M4 steel ball |
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_carriage.png" width="500px">
+<table style="width:100%">
+  <tr>
+    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_front.png"></td>
+    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_back.png"></td> 
+  </tr>
+</table>
 
 
 ### Timing belt lock  
