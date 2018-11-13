@@ -1,5 +1,3 @@
-Step-by-step assembly instructions.  
-
 ## Frame
 
 ### Motor mount
