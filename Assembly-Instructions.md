@@ -25,7 +25,7 @@ Place the M5 screws and nuts as shown in the video, but do not tight them, so th
 | 3 | motor mount fully assembled | 
 | 6 | 20x20 330mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_base_motor.png" width="500px">
+<img src="https://github.com/cooked/3d-cooker/wiki/img/motor_base.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.  
 
@@ -48,7 +48,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 3 | idler mount fully assembled | 
 | 6 | 20x40 330mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/blob/master/resources/assembly_base_idler.png" width="500px">
+<img src="https://github.com/cooked/3d-cooker/wiki/img/idler_base.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.
 
