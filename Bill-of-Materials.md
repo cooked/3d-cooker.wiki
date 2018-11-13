@@ -4,15 +4,6 @@ Depending on the size of printer you're going to build pick the corresponding al
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQp1IfFob64oAKtxH5528NJEeYTy7Vbh8D2turs77OK3_P9DKjz18aGtX5S0x4W1WqSvdmcJk-yeBjy/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
 
 
-## Model T
-
-| |Name | Q.ty| Source | Notes |
-| --- | :--- | :---: | :--- | --- |
-|<img src="http://www.ratrig.com/media/catalog/product/cache/1/small_image/295x295/9df78eab33525d08d6e5fb8d27136e95/4/_/4_12_1.png" width="100" height="100">| VSlot 2040 1000mm  | 3     | [RatRig](http://www.ratrig.com/hardware2/vslot/v-slot-2040.html)| each cut to 250 + 250 + 500 mm|
-| <img src="https://ae01.alicdn.com/kf/HTB1Gb3UNVXXXXX8aFXXq6xXFXXXM/2pcs-3K-Matte-Twill-Carbon-Fiber-Tube-Pipe-OD-8mm-ID-6mm-Length-500mm-Tubes-Twill.jpg" width="100" height="100">| 8x6x500mm carbon fiber tube | 3 | [AliExpress](https://www.aliexpress.com/item/2pcs-3K-Matte-Twill-Carbon-Fiber-Tube-Pipe-OD-8mm-ID-6mm-Length-500mm-Tubes-Twill/32760008446.html?spm=a2g0s.9042311.0.0.klGJbE)| request cuts to get 6 pieces, 245mm each |
-| <img src="https://ae01.alicdn.com/kf/HTB18qk4dYsTMeJjSszdq6AEupXa0/MK3-Heat-bed-220-3mm-Aluminum-Heatbed-dual-power-12V-round-PCB-Heat-bed-for-3D.jpg" width="100" height="100">| 220x3mm round aluminum heat bed | 1 | [AliExpress](https://www.aliexpress.com/item/MK3-Heat-bed-220-3mm-Aluminum-Heatbed-dual-power-12V-or-24V-round-PCB-Heat-bed/32810724832.html?spm=2114.search0104.3.24.6CRd9Q&ws_ab_test=searchweb0_0,searchweb201602_4_10152_10065_10151_10068_10344_10345_10342_10343_10340_10341_10541_10304_10307_10301_10060_10155_10154_10056_10055_10539_10537_10536_10059_10534_10533_100031_5740020_10103_10102_5670015_10142_10107_5660015_10562_10084_10563_10083_10561_10566_10564_10565_10177_10312_10313_10314_5650015_10550_10073_10551_10552_10553_10554_10557,searchweb201603_4,ppcSwitch_3&btsid=8fb5f9c9-909a-49b7-9b93-7527b8539a9a&algo_expid=da62deae-f80d-4b72-a104-69cbdc15acde-3&algo_pvid=da62deae-f80d-4b72-a104-69cbdc15acde) | dual power supply 12/24 VDC |
-
-  
 ## Model B
 
 | |Name | Q.ty| Source | Notes |
