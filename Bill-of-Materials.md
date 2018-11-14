@@ -1,9 +1,7 @@
 The 3DCooker printer is composed of [3D printed parts](https://github.com/cooked/3d-cooker/tree/master/printed-parts) and off-the-shelf components. 
 Depending on the size of printer you're going to build pick the corresponding aluminum profiles from below. All the other parts are the same.  
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQp1IfFob64oAKtxH5528NJEeYTy7Vbh8D2turs77OK3_P9DKjz18aGtX5S0x4W1WqSvdmcJk-yeBjy/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false">
-  
-</iframe>
+
 
 ## Model B
 
