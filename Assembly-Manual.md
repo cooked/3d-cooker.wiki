@@ -1,4 +1,5 @@
 ## Frame
+The printer is composed of [3D printed parts](https://github.com/cooked/3d-cooker/tree/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](http://www.wrecklab.com/tyrion/)     
 
 ### Motor mount
 | Q.ty | Part |
