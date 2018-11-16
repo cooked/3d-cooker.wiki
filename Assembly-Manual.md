@@ -93,8 +93,5 @@ TODO
 ### Arm  
 TODO  
 
-## Hot end  
+## Effector
 TODO  
-
-## Extruder  
-TODO 
