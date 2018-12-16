@@ -18,7 +18,7 @@ NOTE - The bill of material is for a single motor mount. You need to build 3 of 
 
 Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
 Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support).  
-Place the M5 screws and nuts as shown in the video, but do not tight them, so that the alluminum extrusions can slide in place.  
+Place the M5 screws and nuts, but do not tight them, so that the alluminum extrusions can slide in place.  
   
 ### Motor base  
 | Q.ty | Part |
@@ -86,9 +86,9 @@ The main body of the printer is now complete.
   </tr>
 </table>
 
-The towers of the printer frame are a structural element as well as the rails for the printer motion system. The carriage is designed such that it grabs the sides of the tower with the wheels precisely fitting into the V-slot. This guarantees a very smooth motion with the minimum amount of components.
-First snap fit the M3 nut on the back of the carriage, this is needed to fix the belt lock (next section). 
-Mount the 2 threaded steel balls fixing them with the M4 screws (put Loctite on the thread to prevent the screw to come off in case of vibrations).
+The towers of the printer frame are a structural element as well as the rails for the printer motion system. The carriage is designed such that it grabs the sides of the tower with the wheels precisely fitting into the V-slot. This guarantees a very smooth motion with the minimum amount of components.  
+First snap fit the M3 nut on the back of the carriage, this is needed to fix the belt lock (next section).   
+Mount the 2 threaded steel balls fixing them with the M4 screws (put Loctite on the thread to prevent the screw to come off in case of vibrations).  
 Using the M5 screws mount 2 wheels on one side of the carriage, then snap the carriage on the tower, and mount the remaining wheel. Make sure the wheel is well inside the groove before tightening it.  
 
 ### Timing belt lock  
