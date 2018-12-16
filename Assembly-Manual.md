@@ -4,7 +4,7 @@ The printer is composed of [3D printed parts](https://github.com/cooked/3d-cooke
 ### Motor mount
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed motor mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/frame_corner_motor.stl) | 
+| 1 | [3D printed motor mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/corner_motor.stl) | 
 | 1 | NEMA 17 stepper motor |
 | 1 | GT2 20 teeth pulley |
 | 4 | M3x10 DIN 912 screws |
@@ -33,7 +33,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 ### Idler mount  
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed idler mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/frame_corner_idler.stl) | 
+| 1 | [3D printed idler mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/corner_idler.stl) | 
 | 1 | GT2 idler pulley |
 | 1 | M5x25 DIN 912 screw |
 | 1 | M5 nut |
