@@ -106,7 +106,7 @@ Using the M5 screws mount 2 wheels on one side of the carriage, then snap the ca
   </tr>
 </table>
 
-With the carriage in place cut the timing belt to length and mount it going around the motor pulley and the idler pulley. The free ends of the timing belt are secured inside inside the belt lock as shown in the pictures above. The teeth of the timing belt face each other preventing the belt to slip off the lock.
+With the carriage in place cut the timing belt to length and mount it going around the motor pulley and the idler pulley. The free ends of the timing belt are secured inside the belt lock as shown in the pictures above. The teeth of the timing belt face each other preventing the belt to slip off the lock.
 
 <table style="width:100%">
   <tr>
