@@ -1,4 +1,4 @@
-This is the wrek3D wiki where you can find the information needed to build and operate your printer.   
+This is the wreck3D wiki where you can find the information needed to build and operate your printer.   
 
 [[img/printer_S.png|alt=printer]]
 
