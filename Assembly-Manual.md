@@ -15,7 +15,7 @@ The printer is composed of [3D printed parts](../../blob/master/printed-parts) a
 
 NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
-<img src="../img/corner_motor.png" width="500px">
+<img src="img/corner_motor.png" width="500px">
 
 Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
 Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support).  
