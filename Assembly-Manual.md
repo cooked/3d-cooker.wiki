@@ -5,7 +5,7 @@ The printer is composed of [3D printed parts](../../tree/master/printed-parts) a
 ### Motor mount
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed motor mount](../../blob/master/printed-parts/corner_motor.stl) | 
+| 1 | [3D printed motor mount](../blob/master/printed-parts/corner_motor.stl) | 
 | 1 | NEMA 17 stepper motor |
 | 1 | GT2 20 teeth pulley |
 | 4 | M3x10 DIN 912 screws |
