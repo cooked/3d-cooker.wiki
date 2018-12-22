@@ -1,4 +1,4 @@
-The printer is composed of [3D printed parts](../../blob/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](../../blob/master/bom/bom.csv)  
+The printer is composed of [3D printed parts](../../tree/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](../../blob/master/bom/bom.csv)  
 
 ## Frame
 
