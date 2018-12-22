@@ -1,5 +1,5 @@
-Welcome to the 3d-cooker wiki! Here you can find the information needed to build and operate the printer.   
+This is the wrek3D wiki where you can find the information needed to build and operate your printer.   
 
-[[https://github.com/cooked/3d-cooker/wiki/img/printer_S.png|alt=printer]]
+[[img/printer_S.png|alt=printer]]
 
-The parts that go into the build are listed in the [Bill of Materials](https://github.com/wreck-lab/3d-cooker/blob/master/bom/bom.csv). Instructions on how to build and operate the 3d-cooker delta robot can be found in [Assembling instructions](https://github.com/cooked/3d-cooker/wiki/Assembly-Manual).
+All the necessary parts for a build are listed in the [Bill of Materials](https://github.com/wreck-lab/3d-cooker/blob/master/bom/bom.csv). The instructions on how to build and operate the wreck3D delta robot can be found in the [[Manual|Assembly-Manual]].
