@@ -1,4 +1,4 @@
-The printer is composed of [3D printed parts](../../tree/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](../../blob/master/bom/bom.csv)  
+The printer is composed of [3D printed parts](../../tree/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](../blob/master/bom/bom.csv)  
 
 ## Frame
 
@@ -34,7 +34,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 ### Idler mount  
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed idler mount](../../blob/master/printed-parts/corner_idler.stl) | 
+| 1 | [3D printed idler mount](../blob/master/printed-parts/corner_idler.stl) | 
 | 1 | GT2 idler pulley |
 | 1 | M5x25 DIN 912 screw |
 | 1 | M5 nut |
@@ -74,7 +74,7 @@ The main body of the printer is now complete.
 ### Carriage
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed carriage body](../../blob/master/printed-parts/carriage_body.stl) | 
+| 1 | [3D printed carriage body](../blob/master/printed-parts/carriage_body.stl) | 
 | 3 | VSlot mini wheel |
 | 3 | M5x16 DIN 912 screw |
 | 3 | M4x10 DIN 912 screw |
@@ -95,7 +95,7 @@ Using the M5 screws mount 2 wheels on one side of the carriage, then snap the ca
 ### Timing belt lock  
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed carriage belt lock](../../blob/master/printed-parts/carriage_lock.stl) | 
+| 1 | [3D printed carriage belt lock](../blob/master/printed-parts/carriage_lock.stl) | 
 | 1 | M3x12 DIN 912 screw |
 | 1 | M3x10 DIN 912 screw |
 | 1 | M3 nut |
@@ -135,9 +135,9 @@ Repeat for the other end of the carbon fiber tube.
 ## Effector
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed effector base](../../blob/master/printed-parts/effector_base.stl) |
-| 1 | [3D printed effector tower](../../blob/master/printed-parts/effector_tower.stl) |
-| 1 | [3D printed effector collar](../../blob/master/printed-parts/effector_collar.stl) | 
+| 1 | [3D printed effector base](../blob/master/printed-parts/effector_base.stl) |
+| 1 | [3D printed effector tower](../blob/master/printed-parts/effector_tower.stl) |
+| 1 | [3D printed effector collar](../blob/master/printed-parts/effector_collar.stl) | 
 | 6 | 10mm steel balls |
 | 6 | M4x10 DIN 912 screw |
 | 1 | M3x40 DIN 912 screw |
