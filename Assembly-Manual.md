@@ -27,7 +27,7 @@ Place the M5 screws and nuts, but do not tight them, so that the alluminum extru
 | 3 | motor mount fully assembled | 
 | 6 | 20x20 330mm OpenVSlot extrusion |
 
-<img src="../img/motor_base.png" width="500px">
+<img src="img/motor_base.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.  
 
@@ -41,7 +41,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 12 | M5x8 low-profile screw |
 | 12 | M5 hammer nut |
 
-<img src="https://github.com/cooked/3d-cooker/wiki/img/corner_idler.png" width="500px">
+<img src="img/corner_idler.png" width="500px">
 
 
 ### Idler base 
@@ -50,7 +50,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 3 | idler mount fully assembled | 
 | 6 | 20x40 330mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/wiki/img/idler_base.png" width="500px">
+<img src="img/idler_base.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.
 
@@ -61,7 +61,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 1 | idler base assembled | 
 | 3 | 20x40 750mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/wiki/img/frame.png" width="500px">
+<img src="img/frame.png" width="500px">
 
 Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.  
 Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.  
@@ -82,8 +82,8 @@ The main body of the printer is now complete.
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_front.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_back.png"></td> 
+    <td><img src="img/carriage_front.png"></td>
+    <td><img src="img/carriage_back.png"></td> 
   </tr>
 </table>
 
@@ -102,8 +102,8 @@ Using the M5 screws mount 2 wheels on one side of the carriage, then snap the ca
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_belt_lock_side.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_belt_lock_back.png"></td> 
+    <td><img src="img/carriage_belt_lock_side.png"></td>
+    <td><img src="img/carriage_belt_lock_back.png"></td> 
   </tr>
 </table>
 
@@ -111,8 +111,8 @@ With the carriage in place cut the timing belt to length and mount it going arou
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_assembled_front.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/carriage_assembled_side.png"></td> 
+    <td><img src="img/carriage_assembled_front.png"></td>
+    <td><img src="img/carriage_assembled_side.png"></td> 
   </tr>
 </table>
  
@@ -124,8 +124,8 @@ With the carriage in place cut the timing belt to length and mount it going arou
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/arm_detail.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/arm_section.png"></td> 
+    <td><img src="img/arm_detail.png"></td>
+    <td><img src="img/arm_section.png"></td> 
   </tr>
 </table>
 
@@ -147,8 +147,8 @@ Repeat for the other end of the carbon fiber tube.
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/effector_base.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/effector_tower.png"></td> 
+    <td><img src="img/effector_base.png"></td>
+    <td><img src="img/effector_tower.png"></td> 
   </tr>
 </table>
 
@@ -157,8 +157,8 @@ Mount the effector tower pivoting around the M3x40 screw and nut, then take the 
 
 <table style="width:100%">
   <tr>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/effector_hotend.png"></td>
-    <td><img src="https://github.com/cooked/3d-cooker/wiki/img/effector_fan.png"></td> 
+    <td><img src="img/effector_hotend.png"></td>
+    <td><img src="img/effector_fan.png"></td> 
   </tr>
 </table>
 
