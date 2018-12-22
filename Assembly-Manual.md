@@ -1,10 +1,11 @@
+The printer is composed of [3D printed parts](../../blob/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](../../blob/master/bom/bom.csv)  
+
 ## Frame
-The printer is composed of [3D printed parts](https://github.com/cooked/3d-cooker/tree/master/printed-parts) and off-the-shelf components. The complete list of the off-the-shelf elements is provided in the [BOM](http://www.wrecklab.com/tyrion/)     
 
 ### Motor mount
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed motor mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/corner_motor.stl) | 
+| 1 | [3D printed motor mount](../../blob/master/printed-parts/corner_motor.stl) | 
 | 1 | NEMA 17 stepper motor |
 | 1 | GT2 20 teeth pulley |
 | 4 | M3x10 DIN 912 screws |
@@ -14,7 +15,7 @@ The printer is composed of [3D printed parts](https://github.com/cooked/3d-cooke
 
 NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
-<img src="https://github.com/cooked/3d-cooker/wiki/img/corner_motor.png" width="500px">
+<img src="../img/corner_motor.png" width="500px">
 
 Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also be sure that the pulley is flush to the end of the shaft.  
 Fix the stepper motor to the support with M3 screws (use an allen key through the holes on the back of the motor support).  
@@ -26,14 +27,14 @@ Place the M5 screws and nuts, but do not tight them, so that the alluminum extru
 | 3 | motor mount fully assembled | 
 | 6 | 20x20 330mm OpenVSlot extrusion |
 
-<img src="https://github.com/cooked/3d-cooker/wiki/img/motor_base.png" width="500px">
+<img src="../img/motor_base.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.  
 
 ### Idler mount  
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed idler mount](https://github.com/cooked/3d-cooker/blob/master/printed-parts/corner_idler.stl) | 
+| 1 | [3D printed idler mount](../../blob/master/printed-parts/corner_idler.stl) | 
 | 1 | GT2 idler pulley |
 | 1 | M5x25 DIN 912 screw |
 | 1 | M5 nut |
@@ -73,7 +74,7 @@ The main body of the printer is now complete.
 ### Carriage
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed carriage body](https://github.com/cooked/3d-cooker/blob/master/printed-parts/carriage_body.stl) | 
+| 1 | [3D printed carriage body](../../blob/master/printed-parts/carriage_body.stl) | 
 | 3 | VSlot mini wheel |
 | 3 | M5x16 DIN 912 screw |
 | 3 | M4x10 DIN 912 screw |
@@ -94,7 +95,7 @@ Using the M5 screws mount 2 wheels on one side of the carriage, then snap the ca
 ### Timing belt lock  
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed carriage belt lock](https://github.com/cooked/3d-cooker/blob/master/printed-parts/carriage_lock.stl) | 
+| 1 | [3D printed carriage belt lock](../../blob/master/printed-parts/carriage_lock.stl) | 
 | 1 | M3x12 DIN 912 screw |
 | 1 | M3x10 DIN 912 screw |
 | 1 | M3 nut |
@@ -134,9 +135,9 @@ Repeat for the other end of the carbon fiber tube.
 ## Effector
 | Q.ty | Part |
 |-|-| 
-| 1 | [3D printed effector base](https://github.com/cooked/3d-cooker/blob/master/printed-parts/effector_base.stl) |
-| 1 | [3D printed effector tower](https://github.com/cooked/3d-cooker/blob/master/printed-parts/effector_tower.stl) |
-| 1 | [3D printed effector collar](https://github.com/cooked/3d-cooker/blob/master/printed-parts/effector_collar.stl) | 
+| 1 | [3D printed effector base](../../blob/master/printed-parts/effector_base.stl) |
+| 1 | [3D printed effector tower](../../blob/master/printed-parts/effector_tower.stl) |
+| 1 | [3D printed effector collar](../../blob/master/printed-parts/effector_collar.stl) | 
 | 6 | 10mm steel balls |
 | 6 | M4x10 DIN 912 screw |
 | 1 | M3x40 DIN 912 screw |
