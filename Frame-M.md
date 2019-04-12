@@ -25,7 +25,7 @@ Place the M5 screws and nuts, but do not tighten them, so that the alluminum ext
 | 3 | motor mount fully assembled | 
 | 6 | 20x20 330mm OpenVSlot extrusion |
 
-<img src="img/motor_base.png" width="500px">
+<img src="img/motor_base_2.png" width="500px">
 
 Join extrusions and corners together to form a triangular shape. Tighten all the screws making sure they "turn and lock" in place inside the slot.  
 
@@ -59,7 +59,7 @@ Join extrusions and corners together to form a triangular shape. Tighten all the
 | 1 | idler base assembled | 
 | 3 | 20x40 750mm OpenVSlot extrusion |
 
-<img src="img/frame.png" width="500px">
+<img src="img/frame_M.png" width="500px">
 
 Place the idler base on a flat surface. Insert the 20x40 towers into the corner pockets. Make sure the towers slide in completely and touch the bottom of the pockets.  
 Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.  
