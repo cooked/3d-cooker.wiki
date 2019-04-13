@@ -1,4 +1,5 @@
 ## Frame M
+This page details the steps to build the medium frame size of the printer. If you are looking for a smaller build volume, consider the [Frame size S](Frame-S).
 
 ### Motor mount
 | Q.ty | Part |
@@ -13,7 +14,7 @@
 
 NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
-<img src="img/corner_motor.png" width="500px">
+<img src="img/corner_motor_2_SO.png" width="500px">
 
 Mount the pulley on the stepper motor shaft, making sure one of the set screws of the pulley presses against the flat side of the motor shaft. Also, be sure that the pulley is flush to the end of the shaft.  
 Fix the stepper motor to the support with M3 screws (use an Allen key through the holes on the back of the motor support).  
