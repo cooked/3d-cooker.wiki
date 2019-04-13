@@ -10,7 +10,7 @@ This page details the steps to build the medium frame size of the printer. If yo
 | 4 | M3x10 DIN 912 screws |
 | 12 | M5x8 low-profile screw |
 | 12 | M5 hammer nut |
-| 1 | KW11-B switch |
+| 1 | KW11-3Z switch (remove lever) |
 
 NOTE - The bill of material is for a single motor mount. You need to build 3 of them.  
 
