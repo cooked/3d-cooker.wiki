@@ -1,6 +1,6 @@
 ## Frame S
 
-This page details the steps to build the small frame size of the printer. If you need a larger build volume, consider building the [Frame size M](Frame M).
+This page details the steps to build the small frame size of the printer. If you need a larger build volume, consider building the [Frame size M](Frame-M).
 
 ### Motor mount
 | Q.ty | Part |
