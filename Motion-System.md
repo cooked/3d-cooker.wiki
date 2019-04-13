@@ -48,7 +48,7 @@ With the carriage in place cut the timing belt to length and mount it going arou
 ### Arm  
 | Q.ty | Part |
 |-|-| 
-| 1 | 8x6 245mm carbon fiber tube |
+| 1 | 8x6 245mm (330 mm for frame M) carbon fiber tube |
 | 2 | 6x13 magnet rod |
 
 <table style="width:100%">
