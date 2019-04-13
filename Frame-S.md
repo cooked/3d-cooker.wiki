@@ -65,4 +65,4 @@ Place the idler base on a flat surface. Insert the 20x40 towers into the corner 
 Place the motor base on the top of the towers and push it down evenly so that the towers slide into the pocket completely.  
 Tighten all the corner screws paying attention that the frame remains as straight as possible.  
   
-The main body of the printer is now complete.
+The main body of the printer is complete. Next step is the assembly of the [motion system](Motion-System).
